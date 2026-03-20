@@ -1,0 +1,53 @@
+Metadata-Version: 2.4
+Name: scai-agent-backend
+Version: 0.1.0
+Summary: ScAI Agent Framework Backend - FastAPI + LangGraph
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.109.0
+Requires-Dist: uvicorn[standard]>=0.27.0
+Requires-Dist: websockets>=12.0
+Requires-Dist: python-multipart>=0.0.6
+Requires-Dist: langchain>=0.3.0
+Requires-Dist: langgraph>=0.2.0
+Requires-Dist: langchain-openai>=0.2.0
+Requires-Dist: langchain-anthropic>=0.2.0
+Requires-Dist: langchain-ollama>=0.2.0
+Requires-Dist: langchain-mcp-adapters>=0.1.0
+Requires-Dist: pydantic>=2.5.0
+Requires-Dist: pydantic-settings>=2.1.0
+Requires-Dist: clickhouse-connect>=0.7.0
+Requires-Dist: aioch>=0.0.2
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: httpx>=0.26.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: mcp>=1.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: httpx>=0.26.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+
+# ScAI Agent Backend
+
+智能体框架后端 - FastAPI + LangGraph
+
+## 环境变量设置
+
+复制 `.env.example` 为 `.env` 并填写配置：
+
+```bash
+cp .env.example .env
+```
+
+## 安装依赖
+
+```bash
+pip install -e .
+```
+
+## 启动服务
+
+```bash
+uvicorn app.main:app --reload --port 8000
+```

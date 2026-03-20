@@ -1,0 +1,1032 @@
+2026-03-10 19:07:55 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:01 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:09 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:24 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:32 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:46 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:47 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:08:55 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:07 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:15 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:16 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:24 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:28 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:36 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:39 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:09:47 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:10:20 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:10:28 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:10:47 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:10:55 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:11:39 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:11:47 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:12:58 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:13:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:13:30 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:13:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:14:04 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:14:12 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:14:19 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:14:27 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:20:33 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:20:41 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:21:20 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:21:37 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:23:37 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:23:51 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:24:19 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:24:23 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:24:28 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=6cdccd73-3a93-421b-b862-5bc49df6f57c
+2026-03-10 19:24:30 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=19d0e831-e676-4a71-9562-4378ae068ee6
+2026-03-10 19:24:55 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:24:57 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:25:05 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:25:05 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用query_satellites工具查询Starlink星座最后一次发射卫星的时间
+2026-03-10 19:25:05 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:25:07 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:25:11 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=5910
+2026-03-10 19:25:11 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:25:12 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:26:08 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:26:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:26:17 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:26:17 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 通过卫星数据库查询中国最新发射任务的详细信息
+2026-03-10 19:26:17 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:26:19 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:26:29 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=11810
+2026-03-10 19:26:29 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:26:30 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:27:24 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:27:26 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:27:43 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:27:43 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询中国当前处于活跃状态的卫星列表
+2026-03-10 19:27:43 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:27:44 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:27:52 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=9478
+2026-03-10 19:27:52 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:27:54 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:31:48 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:31:50 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:31:58 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:31:58 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用数据库查询中国当前活跃的卫星数量
+2026-03-10 19:31:58 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:32:00 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:32:06 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=8166
+2026-03-10 19:32:06 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:32:07 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:33:26 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:33:29 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:33:36 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:33:36 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询中国当前活跃卫星列表并按发射时间排序
+2026-03-10 19:33:36 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:33:37 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:33:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=11127
+2026-03-10 19:33:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:33:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 从查询结果中提取最早发射的卫星名称
+2026-03-10 19:33:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: null
+2026-03-10 19:33:47 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 工具不存在: null (resolved=null). 当前可用工具: add, divide, draw_chart, multiply, power, query_satellites, subtract
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 306, in executor_node
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: 工具不存在: null (resolved=null). 当前可用工具: add, divide, draw_chart, multiply, power, query_satellites, subtract
+2026-03-10 19:33:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=1
+2026-03-10 19:33:47 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 19:33:48 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:33:53 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:33:54 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:03 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:34:03 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询卫星数据
+2026-03-10 19:34:03 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:34:05 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:13 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=10485
+2026-03-10 19:34:13 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:34:13 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 从查询结果中提取最早发射的卫星名称
+2026-03-10 19:34:13 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: null
+2026-03-10 19:34:13 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 工具不存在: null (resolved=null). 当前可用工具: add, divide, draw_chart, multiply, power, query_satellites, subtract
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 306, in executor_node
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: 工具不存在: null (resolved=null). 当前可用工具: add, divide, draw_chart, multiply, power, query_satellites, subtract
+2026-03-10 19:34:13 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=0
+2026-03-10 19:34:13 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 19:34:14 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:20 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:34:22 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:31 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:34:31 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询所有卫星信息
+2026-03-10 19:34:31 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:34:33 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:38 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 查询失败: SQL 包含非 SQL 文本（如思维链/代码块标记）
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 378, in executor_node
+    raise RuntimeError(result)
+RuntimeError: 查询失败: SQL 包含非 SQL 文本（如思维链/代码块标记）
+2026-03-10 19:34:38 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=7328
+2026-03-10 19:34:38 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 19:34:39 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:50 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:34:51 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:34:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:34:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询卫星发射时间信息
+2026-03-10 19:34:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:34:58 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:35:06 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=9829
+2026-03-10 19:35:06 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:35:06 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:38:07 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:38:08 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:38:17 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:38:17 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用卫星数据查询工具获取空间碎片统计信息
+2026-03-10 19:38:17 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:38:19 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:38:27 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 查询失败: Received ClickHouse exception, code: 62, server response: Code: 62. DB::Exception: Unrecognized token: Syntax error: failed at position 82 (请) (line 1, col 82): 请生成一条可执行 SQL。只输出 SQL，不要输出任何解释、推理或标签。) AS _scai_sat_query LIMIT 501
+ FORMAT Native. . (SYNTAX_ERROR) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 378, in executor_node
+    raise RuntimeError(result)
+RuntimeError: 查询失败: Received ClickHouse exception, code: 62, server response: Code: 62. DB::Exception: Unrecognized token: Syntax error: failed at position 82 (请) (line 1, col 82): 请生成一条可执行 SQL。只输出 SQL，不要输出任何解释、推理或标签。) AS _scai_sat_query LIMIT 501
+ FORMAT Native. . (SYNTAX_ERROR) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+2026-03-10 19:38:27 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=9608
+2026-03-10 19:38:27 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 19:38:27 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:38:34 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:38:35 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:38:44 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:38:44 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用卫星数据查询工具获取空间碎片统计信息
+2026-03-10 19:38:44 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:38:47 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:38:52 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7358
+2026-03-10 19:38:52 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:38:52 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:39:52 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:39:54 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:40:02 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:40:02 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用数据库查询工具获取SkySat星座的卫星列表
+2026-03-10 19:40:02 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:40:05 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:40:09 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7108
+2026-03-10 19:40:09 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:40:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:40:49 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:40:51 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:41:02 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:41:02 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询SkySat星座卫星的发射时间数据
+2026-03-10 19:41:02 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:41:05 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:41:22 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=19552
+2026-03-10 19:41:22 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:41:23 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:43:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=19d0e831-e676-4a71-9562-4378ae068ee6
+2026-03-10 19:43:12 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=adcaf5e4-4120-4969-b8ff-d29062ec6dcf
+2026-03-10 19:43:44 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:43:45 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:43:55 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:43:55 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询Skysat星座的卫星信息，获取卫星名称和发射日期
+2026-03-10 19:43:55 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:43:57 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:44:14 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=18780
+2026-03-10 19:44:14 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:44:15 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:45:55 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=adcaf5e4-4120-4969-b8ff-d29062ec6dcf
+2026-03-10 19:46:04 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=adcaf5e4-4120-4969-b8ff-d29062ec6dcf
+2026-03-10 19:46:31 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=adcaf5e4-4120-4969-b8ff-d29062ec6dcf
+2026-03-10 19:46:32 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=486186ae-1896-4b3c-87a4-4a713caca123
+2026-03-10 19:46:34 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:46:36 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:46:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:46:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用SQL查询Skysat星座中发射日期最早和最晚的卫星名称
+2026-03-10 19:46:47 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:46:49 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:48:57 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT s.name, s.launchDate
+FROM satellites s
+JOIN constellations c ON s.constellation = c.constellation
+WHERE c.constellation_name = 'Skysat'
+AND (
+    toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) = (
+        SELECT min(toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))))
+        FROM satellites
+        WHERE constellation = c.constellation
+    )
+    OR
+    toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) = (
+        SELECT max(toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))))
+        FROM satellites
+        WHERE constellation = c.constellation
+    )
+)
+2026-03-10 19:48:57 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT s.name, s.launchDate
+FROM satellites s
+JOIN constellations c ON s.constellation = c.constellation
+WHERE c.constellation_name = 'Skysat'
+AND (
+    toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) = (
+        SELECT min(toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))))
+        FROM satellites
+        WHERE constellation = c.constellation
+    )
+    OR
+    toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) = (
+        SELECT max(toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))))
+        FROM satellites
+        WHERE constellation = c.constellation
+    )
+)
+2026-03-10 19:48:57 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 查询失败: Received ClickHouse exception, code: 1, server response: Code: 1. DB::Exception: Resolved identifier 'c.constellation' in parent scope to expression 'c.constellation' with correlated column 'constellation'. In scope (SELECT min(toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d')))) FROM satellites WHERE constellation = c.constellation). (UNSUPPORTED_METHOD) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 378, in executor_node
+    raise RuntimeError(result)
+RuntimeError: 查询失败: Received ClickHouse exception, code: 1, server response: Code: 1. DB::Exception: Resolved identifier 'c.constellation' in parent scope to expression 'c.constellation' with correlated column 'constellation'. In scope (SELECT min(toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d')))) FROM satellites WHERE constellation = c.constellation). (UNSUPPORTED_METHOD) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+2026-03-10 19:48:57 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Agent execution failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1276, in close_connection
+    await self.transfer_data_task
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 940, in transfer_data
+    message = await self.read_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1010, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1087, in read_data_frame
+    frame = await self.read_frame(max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1144, in read_frame
+    frame = await Frame.read(
+            ^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\framing.py", line 70, in read
+    data = await reader(2)
+           ^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\asyncio\streams.py", line 769, in readexactly
+    await self._wait_for_data('readexactly')
+  File "D:\Conda\anaconda\envs\ScAI\Lib\asyncio\streams.py", line 539, in _wait_for_data
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 329, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 618, in send
+    await self.ensure_open()
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 916, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: sent 1012 (service restart); no close frame received
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 86, in send
+    await self._send(message)
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 342, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 352, in run_agent
+    final_state = await graph.ainvoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\main.py", line 3161, in ainvoke
+    async for chunk in self.astream(
+    ...<29 lines>...
+            chunks.append(chunk)
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\main.py", line 2974, in astream
+    async for _ in runner.atick(
+    ...<13 lines>...
+            yield o
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\_runner.py", line 304, in atick
+    await arun_with_retry(
+    ...<15 lines>...
+    )
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\_retry.py", line 138, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\_internal\_runnable.py", line 705, in ainvoke
+    input = await asyncio.create_task(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        step.ainvoke(input, config, **kwargs), context=context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\_internal\_runnable.py", line 473, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\graph.py", line 97, in executor_with_callback
+    return await executor_node(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 450, in executor_node
+    await on_task_update(current_task.id, current_task.status, current_task.result)
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 299, in on_task_update
+    await websocket.send_json({
+    ...<4 lines>...
+    })
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 89, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+During task with name 'executor' and id '2a95cb84-89c4-5772-703c-231dc8ad6f09'
+2026-03-10 19:48:57 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket error: session_id=486186ae-1896-4b3c-87a4-4a713caca123
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1276, in close_connection
+    await self.transfer_data_task
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 940, in transfer_data
+    message = await self.read_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1010, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1087, in read_data_frame
+    frame = await self.read_frame(max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 1144, in read_frame
+    frame = await Frame.read(
+            ^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\framing.py", line 70, in read
+    data = await reader(2)
+           ^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\asyncio\streams.py", line 769, in readexactly
+    await self._wait_for_data('readexactly')
+  File "D:\Conda\anaconda\envs\ScAI\Lib\asyncio\streams.py", line 539, in _wait_for_data
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 329, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 618, in send
+    await self.ensure_open()
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\websockets\legacy\protocol.py", line 916, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: sent 1012 (service restart); no close frame received
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 86, in send
+    await self._send(message)
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 342, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 352, in run_agent
+    final_state = await graph.ainvoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\main.py", line 3161, in ainvoke
+    async for chunk in self.astream(
+    ...<29 lines>...
+            chunks.append(chunk)
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\main.py", line 2974, in astream
+    async for _ in runner.atick(
+    ...<13 lines>...
+            yield o
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\_runner.py", line 304, in atick
+    await arun_with_retry(
+    ...<15 lines>...
+    )
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\pregel\_retry.py", line 138, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\_internal\_runnable.py", line 705, in ainvoke
+    input = await asyncio.create_task(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        step.ainvoke(input, config, **kwargs), context=context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langgraph\_internal\_runnable.py", line 473, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\graph.py", line 97, in executor_with_callback
+    return await executor_node(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 450, in executor_node
+    await on_task_update(current_task.id, current_task.status, current_task.result)
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 299, in on_task_update
+    await websocket.send_json({
+    ...<4 lines>...
+    })
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 89, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+During task with name 'executor' and id '2a95cb84-89c4-5772-703c-231dc8ad6f09'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 254, in websocket_chat
+    await run_agent(user_id, session_id, user_content, websocket)
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 395, in run_agent
+    await websocket.send_json({
+    ...<2 lines>...
+    })
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\starlette\websockets.py", line 98, in send
+    raise RuntimeError('Cannot call "send" once a close message has been sent.')
+RuntimeError: Cannot call "send" once a close message has been sent.
+2026-03-10 19:49:47 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=486186ae-1896-4b3c-87a4-4a713caca123
+2026-03-10 19:49:52 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=486186ae-1896-4b3c-87a4-4a713caca123
+2026-03-10 19:49:53 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=b4d00cf7-6be5-4404-87ee-07d797c5b9e6
+2026-03-10 19:50:16 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:51:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=b4d00cf7-6be5-4404-87ee-07d797c5b9e6
+2026-03-10 19:51:07 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=d3fc5d75-a804-4a36-ae8f-3543948b74de
+2026-03-10 19:51:10 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 19:51:12 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:51:18 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 19:51:18 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询Skysat星座卫星的发射日期信息
+2026-03-10 19:51:18 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 19:51:20 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 19:53:28 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT s.ID, s.name, s.launchDate
+FROM satellites s
+JOIN constellations c ON s.constellation = c.constellation
+WHERE c.constellation_name = 'Skysat'
+ORDER BY toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) ASC
+LIMIT 1
+UNION ALL
+SELECT s.ID, s.name, s.launchDate
+FROM satellites s
+JOIN constellations c ON s.constellation = c.constellation
+WHERE c.constellation_name = 'Skysat'
+ORDER BY toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) DESC
+LIMIT 1
+2026-03-10 19:53:28 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT s.ID, s.name, s.launchDate
+FROM satellites s
+JOIN constellations c ON s.constellation = c.constellation
+WHERE c.constellation_name = 'Skysat'
+ORDER BY toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) ASC
+LIMIT 1
+UNION ALL
+SELECT s.ID, s.name, s.launchDate
+FROM satellites s
+JOIN constellations c ON s.constellation = c.constellation
+WHERE c.constellation_name = 'Skysat'
+ORDER BY toDate(coalesce(parseDateTimeBestEffortOrNull(s.launchDate), parseDateTimeOrNull(s.launchDate, '%Y %b %d'))) DESC
+LIMIT 1
+2026-03-10 19:53:28 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=130253
+2026-03-10 19:53:28 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 19:53:29 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:14:01 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=d3fc5d75-a804-4a36-ae8f-3543948b74de
+2026-03-10 20:14:02 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=4366b48a-81dc-4c5e-9f12-f6ccacf5317e
+2026-03-10 20:14:03 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4366b48a-81dc-4c5e-9f12-f6ccacf5317e
+2026-03-10 20:14:03 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=d3fc5d75-a804-4a36-ae8f-3543948b74de
+2026-03-10 20:17:29 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=d3fc5d75-a804-4a36-ae8f-3543948b74de
+2026-03-10 20:17:30 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-10 20:17:33 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-10 20:17:43 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-10 20:18:18 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:18:19 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:18:21 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:18:21 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 识别用户问候语并生成回应
+2026-03-10 20:18:22 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:18:24 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=3120
+2026-03-10 20:18:24 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 20:18:25 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:19:22 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:19:24 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:19:33 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:19:33 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询卫星数量排名前五的国家
+2026-03-10 20:19:33 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:19:34 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+GROUP BY country
+ORDER BY count DESC
+LIMIT 5
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+GROUP BY country
+ORDER BY count DESC
+LIMIT 5
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=6310
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 绘制卫星数量直方图
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: draw_chart
+2026-03-10 20:19:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=106
+2026-03-10 20:19:39 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 20:19:40 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:21:23 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:21:25 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:21:30 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:21:30 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用卫星数据查询工具获取SkySat C3卫星的传感器参数
+2026-03-10 20:21:30 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:21:32 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:21:37 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT 
+  sensor_paras.sensor_type, 
+  sensor_paras.sensor_value 
+FROM 
+  sensor_paras 
+INNER JOIN 
+  satellites 
+ON 
+  sensor_paras.ID = satellites.ID 
+WHERE 
+  satellites.name ILIKE 'SkySat C3'
+2026-03-10 20:21:37 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT 
+  sensor_paras.sensor_type, 
+  sensor_paras.sensor_value 
+FROM 
+  sensor_paras 
+INNER JOIN 
+  satellites 
+ON 
+  sensor_paras.ID = satellites.ID 
+WHERE 
+  satellites.name ILIKE 'SkySat C3'
+2026-03-10 20:21:37 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7301
+2026-03-10 20:21:37 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 20:21:38 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:22:19 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:22:21 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:22:28 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:22:28 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 通过卫星数据库查询41774号卫星的传感器参数
+2026-03-10 20:22:28 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:22:30 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:22:36 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT sensor_type, sensor_value FROM sensor_paras WHERE ID = '41774'
+2026-03-10 20:22:36 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT sensor_type, sensor_value FROM sensor_paras WHERE ID = '41774'
+2026-03-10 20:22:36 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7882
+2026-03-10 20:22:36 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 20:22:37 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:23:46 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:23:48 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:23:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:23:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询卫星表中净质量最大值
+2026-03-10 20:23:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:23:58 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:24:12 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT ID, name, dryMass FROM satellites ORDER BY CAST(dryMass AS Int64) DESC LIMIT 1
+2026-03-10 20:24:12 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT ID, name, dryMass FROM satellites ORDER BY CAST(dryMass AS Int64) DESC LIMIT 1
+2026-03-10 20:24:12 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 查询失败: Received ClickHouse exception, code: 6, server response: Code: 6. DB::Exception: Cannot parse string '1.47' as Int64: syntax error at position 1 (parsed just '1'). Note: there are toInt64OrZero and toInt64OrNull functions, which returns zero/NULL instead of throwing exception.: while executing 'FUNCTION CAST(__table2.dryMass : 1, 'Int64'_String :: 3) -> CAST(__table2.dryMass, 'Int64'_String) Int64 : 2'. (CANNOT_PARSE_TEXT) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 378, in executor_node
+    raise RuntimeError(result)
+RuntimeError: 查询失败: Received ClickHouse exception, code: 6, server response: Code: 6. DB::Exception: Cannot parse string '1.47' as Int64: syntax error at position 1 (parsed just '1'). Note: there are toInt64OrZero and toInt64OrNull functions, which returns zero/NULL instead of throwing exception.: while executing 'FUNCTION CAST(__table2.dryMass : 1, 'Int64'_String :: 3) -> CAST(__table2.dryMass, 'Int64'_String) Int64 : 2'. (CANNOT_PARSE_TEXT) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+2026-03-10 20:24:12 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=15973
+2026-03-10 20:24:12 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 20:24:13 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:24:20 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:24:21 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:24:29 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:24:29 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询净质量最大值，使用浮点数类型转换处理非整数数据
+2026-03-10 20:24:29 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:24:32 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:24:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT name FROM satellites ORDER BY toFloat64(dryMass) DESC LIMIT 1
+2026-03-10 20:24:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT name FROM satellites ORDER BY toFloat64(dryMass) DESC LIMIT 1
+2026-03-10 20:24:39 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 查询失败: Received ClickHouse exception, code: 6, server response: Code: 6. DB::Exception: Cannot parse string '25 ' as Float64: syntax error at position 2 (parsed just '25'). Note: there are toFloat64OrZero and toFloat64OrNull functions, which returns zero/NULL instead of throwing exception.: while executing 'FUNCTION toFloat64(__table2.dryMass :: 0) -> toFloat64(__table2.dryMass) Float64 : 1'. (CANNOT_PARSE_TEXT) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 378, in executor_node
+    raise RuntimeError(result)
+RuntimeError: 查询失败: Received ClickHouse exception, code: 6, server response: Code: 6. DB::Exception: Cannot parse string '25 ' as Float64: syntax error at position 2 (parsed just '25'). Note: there are toFloat64OrZero and toFloat64OrNull functions, which returns zero/NULL instead of throwing exception.: while executing 'FUNCTION toFloat64(__table2.dryMass :: 0) -> toFloat64(__table2.dryMass) Float64 : 1'. (CANNOT_PARSE_TEXT) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+2026-03-10 20:24:39 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=10394
+2026-03-10 20:24:39 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 20:24:40 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:24:48 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:24:49 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:24:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:24:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询卫星数据并清洗质量字段
+2026-03-10 20:24:56 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:24:58 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:25:04 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT name, toFloat64OrNull(trim(dryMass)) as dryMass FROM satellites WHERE dryMass != '' ORDER BY dryMass DESC LIMIT 1
+2026-03-10 20:25:04 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT name, toFloat64OrNull(trim(dryMass)) as dryMass FROM satellites WHERE dryMass != '' ORDER BY dryMass DESC LIMIT 1
+2026-03-10 20:25:04 | ERROR | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task failed: 查询失败: Received ClickHouse exception, code: 72, server response: Code: 72. DB::Exception: Cannot read floating point value: while converting '' to Float64: while executing 'FUNCTION notEquals(toFloat64OrNull(trimBoth(__table2.dryMass)) : 3, ''_String :: 1) -> notEquals(toFloat64OrNull(trimBoth(__table2.dryMass)), ''_String) Nullable(UInt8) : 2': While executing MergeTreeSelect(pool: ReadPoolInOrder, algorithm: InOrder). (CANNOT_PARSE_NUMBER) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\agent\nodes\executor.py", line 378, in executor_node
+    raise RuntimeError(result)
+RuntimeError: 查询失败: Received ClickHouse exception, code: 72, server response: Code: 72. DB::Exception: Cannot read floating point value: while converting '' to Float64: while executing 'FUNCTION notEquals(toFloat64OrNull(trimBoth(__table2.dryMass)) : 3, ''_String :: 1) -> notEquals(toFloat64OrNull(trimBoth(__table2.dryMass)), ''_String) Nullable(UInt8) : 2': While executing MergeTreeSelect(pool: ReadPoolInOrder, algorithm: InOrder). (CANNOT_PARSE_NUMBER) (version 25.3.6.56 (official build)) (for url http://10.0.3.4:8124)
+2026-03-10 20:25:04 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=failed duration_ms=8407
+2026-03-10 20:25:04 | INFO | app.agent.nodes.reflector | user=4a8166e72ad94f83bb107af41671e674 | Reflector running
+2026-03-10 20:25:05 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:25:19 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-10 20:25:20 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:25:27 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-10 20:25:27 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询卫星数据并清洗质量字段
+2026-03-10 20:25:27 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-10 20:25:29 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-10 20:25:35 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT ID, name, dryMass FROM satellites WHERE dryMass != '' ORDER BY dryMass DESC LIMIT 1
+2026-03-10 20:25:35 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT ID, name, dryMass FROM satellites WHERE dryMass != '' ORDER BY dryMass DESC LIMIT 1
+2026-03-10 20:25:35 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7900
+2026-03-10 20:25:35 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-10 20:25:36 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:27:34 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-11 18:29:20 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-11 18:29:23 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-11 18:29:27 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-11 18:30:08 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=3b8a5adf-45a6-4450-9a8d-931fd83ccaed
+2026-03-11 18:30:29 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-11 18:31:29 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=3b8a5adf-45a6-4450-9a8d-931fd83ccaed
+2026-03-11 18:31:32 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=3b8a5adf-45a6-4450-9a8d-931fd83ccaed
+2026-03-11 18:31:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=812e4a0d-b432-4f2b-85db-29efd9cdb474
+2026-03-11 18:31:43 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 404 Not Found"
+2026-03-11 18:31:43 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\SCAI_agent\backend\app\api\chat.py", line 448, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<31 lines>...
+                })
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError: model "qwen3:30b-a3b-fp16" not found, try pulling it first (status code: 404)
+2026-03-11 18:32:45 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:33:49 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=812e4a0d-b432-4f2b-85db-29efd9cdb474
+2026-03-11 18:33:49 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=2d547334-1227-4bee-813b-d1e4cb7bd076
+2026-03-11 18:33:53 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-11 18:33:57 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:34:15 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-11 18:34:15 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 回复用户问候
+2026-03-11 18:35:08 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:35:24 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=69312
+2026-03-11 18:35:24 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-11 18:35:25 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:35:57 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-11 18:36:01 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:36:19 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-11 18:36:19 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 李白是唐代著名浪漫主义诗人，被后世誉为'诗仙'，代表作有《将进酒》《蜀道难》等。
+2026-03-11 18:36:21 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:36:45 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=25154
+2026-03-11 18:36:45 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-11 18:36:46 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-11 18:38:35 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=2d547334-1227-4bee-813b-d1e4cb7bd076
+2026-03-12 09:32:07 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=2d547334-1227-4bee-813b-d1e4cb7bd076
+2026-03-12 09:32:13 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=2d547334-1227-4bee-813b-d1e4cb7bd076
+2026-03-12 09:32:14 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=812e4a0d-b432-4f2b-85db-29efd9cdb474
+2026-03-12 09:33:07 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=812e4a0d-b432-4f2b-85db-29efd9cdb474
+2026-03-12 09:33:09 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-12 09:34:33 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-12 09:34:51 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-12 09:34:53 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=51e20e0b-3930-4571-b47b-ba63e859ed8b
+2026-03-12 09:34:53 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:35:54 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 09:39:42 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:39:50 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:40:40 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:45:32 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:45:33 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:45:33 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:46:27 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:46:35 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:47:13 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:47:20 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:51:26 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:51:29 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 09:51:34 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 09:53:16 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 10:11:18 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=385d35f1-a1aa-4723-9112-54e148b90a01
+2026-03-12 10:11:18 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 10:12:27 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-12 10:12:32 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 10:15:16 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-12 10:15:16 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询2025年中、美、俄三国卫星发射数量
+2026-03-12 10:15:16 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-12 10:15:21 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+WHERE country IN ('CN', 'US', 'RU')
+  AND toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))) BETWEEN '2025-01-01' AND '2025-12-31'
+GROUP BY country
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+WHERE country IN ('CN', 'US', 'RU')
+  AND toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))) BETWEEN '2025-01-01' AND '2025-12-31'
+GROUP BY country
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=112071
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 根据查询结果绘制卫星发射数量统计图表
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: draw_chart
+2026-03-12 10:17:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=160
+2026-03-12 10:17:08 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-12 10:17:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 15:24:19 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 15:24:28 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 15:28:27 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 15:28:29 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 15:28:29 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:29:19 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 15:40:31 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:45:13 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:46:43 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:14 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:17 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:21 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:25 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:29 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:33 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:37 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:41 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:45 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:49 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:53 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:58:56 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 15:59:05 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 16:24:05 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 16:31:47 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-12 17:14:30 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-12 17:14:43 | INFO | app.api.llm | user=4a8166e72ad94f83bb107af41671e674 | User LLM config updated: user_id=4a8166e72ad94f83bb107af41671e674 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-12 17:14:52 | INFO | app.api.llm | user=4a8166e72ad94f83bb107af41671e674 | User LLM config updated: user_id=4a8166e72ad94f83bb107af41671e674 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-12 17:15:01 | INFO | app.api.llm | user=4a8166e72ad94f83bb107af41671e674 | User LLM params updated: user_id=4a8166e72ad94f83bb107af41671e674 temperature=0.3 max_tokens=9800 top_p=0.9 top_k=40
+2026-03-12 17:22:45 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:43:12 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:43:42 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:43:42 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:44:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:44:45 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:45:04 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:45:04 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:46:12 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=d3e1983c-cbbb-4434-9b1c-ba85bf870c52
+2026-03-12 17:46:31 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=d3e1983c-cbbb-4434-9b1c-ba85bf870c52
+2026-03-12 17:48:37 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-12 17:48:52 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 17:56:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:58:21 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:43:48 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:54:30 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=2f316aa7-7f4f-44a6-bed5-990e4c7ad385
+2026-03-19 17:43:58 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-19 17:44:02 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:44:03 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=7c7f44bd-2b26-4ee1-84ca-13e9cefd5b39
+2026-03-19 17:44:04 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=299fb0a1-5126-4eee-b30b-e40a50b65005
+2026-03-19 17:44:05 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:44:11 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 752, in inner
+    async with self._client.stream(*args, **kwargs) as r:
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2026-03-19 17:46:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=8121f180-15ab-46d9-9afd-afed503e3cd8
+2026-03-19 17:47:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:48:35 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:49:17 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:49:56 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 17:50:35 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 17:50:41 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 计算3.13的8.179次方
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: power
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 计算2.17乘以3.175
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: multiply
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=5
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 计算9.117的2.113次方
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: power
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=4
+2026-03-19 17:51:51 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 17:51:53 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:52:55 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=70fd823a-363c-4843-b842-e645e0f4010b
+2026-03-19 17:52:59 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:53:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=7c7f44bd-2b26-4ee1-84ca-13e9cefd5b39
+2026-03-19 17:53:16 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=299fb0a1-5126-4eee-b30b-e40a50b65005
+2026-03-19 17:53:17 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=70fd823a-363c-4843-b842-e645e0f4010b
+2026-03-19 17:53:21 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 17:53:26 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:54:42 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:54:42 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询2024年中美俄三国卫星发射数量
+2026-03-19 17:54:42 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-19 17:54:47 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+WHERE
+  country IN ('CN', 'US', 'RU')
+  AND toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))) BETWEEN '2024-01-01' AND '2024-12-31'
+GROUP BY country
+ORDER BY country
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+WHERE
+  country IN ('CN', 'US', 'RU')
+  AND toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))) BETWEEN '2024-01-01' AND '2024-12-31'
+GROUP BY country
+ORDER BY country
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=85815
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 根据查询结果绘制柱状图
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: draw_chart
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=181
+2026-03-19 17:56:08 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 17:56:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:57:02 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 17:57:04 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 17:57:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:57:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 17:57:13 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 17:57:18 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用draw_chart工具绘制小麦年产量折线图
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: draw_chart
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=134
+2026-03-19 17:59:08 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 18:00:57 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4ac7072a-6853-4b0f-8331-8efd966b065e
+2026-03-19 18:01:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:01:12 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-19 18:05:45 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:15 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4ac7072a-6853-4b0f-8331-8efd966b065e
+2026-03-19 18:10:22 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:28 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 18:10:29 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 18:10:52 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 18:10:52 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 回复用户问候
+2026-03-19 18:10:54 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 18:11:09 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=16312
+2026-03-19 18:11:09 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 18:11:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 18:19:40 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=91cb23a6-5b84-440c-a4cc-566cd71339fb
+2026-03-19 18:19:50 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=971f59f9-1935-4338-bff8-45125e645f10

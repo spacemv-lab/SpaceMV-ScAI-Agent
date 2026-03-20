@@ -1,0 +1,18 @@
+mcp_servers:
+  # 计算器工具 - 用于调试
+  - name: "calculator"
+    transport: "stdio"
+    command: "python"
+    args: ["-m", "app.mcp_servers.calculator"]
+
+  # 图表工具 - 根据输入数据绘制图表
+  - name: "chart"
+    transport: "stdio"
+    command: "python"
+    args: ["-m", "app.mcp_servers.chart"]
+
+  # satellites 数据查询工具（只读 SQL）
+  - name: "satellites_query"
+    transport: "stdio"
+    command: "python"
+    args: ["-m", "app.mcp_servers.satellites_query"]

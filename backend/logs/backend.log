@@ -1,0 +1,775 @@
+2026-03-12 16:30:40 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-12 16:30:40 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-12 16:30:40 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-12 16:30:40 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 16:30:41 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-12 16:30:41 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 16:30:43 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-12 16:30:43 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 16:30:45 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-12 16:30:45 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-12 16:30:45 | INFO | app.main | user=- | Available tools loaded:
+2026-03-12 16:31:28 | INFO | app.api.auth | user=- | Login attempt: name=admin
+2026-03-12 16:31:28 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-12 16:31:47 | INFO | app.api.auth | user=- | Login attempt: name=zzy222
+2026-03-12 16:31:47 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-12 17:14:30 | INFO | app.api.auth | user=- | Login attempt: name=zzy222
+2026-03-12 17:14:30 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-12 17:14:32 | INFO | app.api.auth | user=- | Login attempt: name=admin
+2026-03-12 17:14:32 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-12 17:14:43 | INFO | app.api.llm | user=4a8166e72ad94f83bb107af41671e674 | User LLM config updated: user_id=4a8166e72ad94f83bb107af41671e674 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-12 17:14:52 | INFO | app.api.llm | user=4a8166e72ad94f83bb107af41671e674 | User LLM config updated: user_id=4a8166e72ad94f83bb107af41671e674 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-12 17:14:57 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:32b-q8_0
+2026-03-12 17:15:01 | INFO | app.api.llm | user=4a8166e72ad94f83bb107af41671e674 | User LLM params updated: user_id=4a8166e72ad94f83bb107af41671e674 temperature=0.3 max_tokens=9800 top_p=0.9 top_k=40
+2026-03-12 17:15:07 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM params updated: user_id=a138a746935c4b6da846c0ac165ec297 temperature=0.3 max_tokens=11200 top_p=0.9 top_k=40
+2026-03-12 17:15:37 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:15:48 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 17:17:19 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:22:45 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:43:04 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 17:43:12 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:43:18 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:43:28 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 17:43:42 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:43:42 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:43:44 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:43:44 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:44:34 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 17:44:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:44:40 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:44:45 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=0b90cbdd-9c82-45c4-8047-5c0ce8811631
+2026-03-12 17:44:45 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=d3e1983c-cbbb-4434-9b1c-ba85bf870c52
+2026-03-12 17:44:52 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:45:04 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:45:04 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:46:03 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:46:03 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:46:12 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=d3e1983c-cbbb-4434-9b1c-ba85bf870c52
+2026-03-12 17:46:12 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:46:12 | INFO | app.main | user=- | Closing MCP connections
+2026-03-12 17:46:13 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-12 17:46:18 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-12 17:46:18 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-12 17:46:18 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-12 17:46:18 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:46:20 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-12 17:46:20 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:46:22 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-12 17:46:22 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:46:24 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-12 17:46:24 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-12 17:46:24 | INFO | app.main | user=- | Available tools loaded:
+2026-03-12 17:46:24 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:46:25 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:46:25 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=d3e1983c-cbbb-4434-9b1c-ba85bf870c52
+2026-03-12 17:46:31 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=d3e1983c-cbbb-4434-9b1c-ba85bf870c52
+2026-03-12 17:46:48 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:47:31 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:47:33 | INFO | app.main | user=- | Closing MCP connections
+2026-03-12 17:47:34 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-12 17:47:42 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-12 17:47:42 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-12 17:47:42 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-12 17:47:42 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:47:44 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-12 17:47:44 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:47:46 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-12 17:47:46 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:47:48 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-12 17:47:48 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-12 17:47:48 | INFO | app.main | user=- | Available tools loaded:
+2026-03-12 17:48:06 | INFO | app.main | user=- | Closing MCP connections
+2026-03-12 17:48:07 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-12 17:48:11 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-12 17:48:11 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-12 17:48:11 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-12 17:48:11 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:48:13 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-12 17:48:13 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:48:16 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-12 17:48:16 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-12 17:48:18 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-12 17:48:18 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-12 17:48:18 | INFO | app.main | user=- | Available tools loaded:
+2026-03-12 17:48:37 | INFO | app.api.auth | user=- | Login attempt: name=zzy222
+2026-03-12 17:48:37 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-12 17:48:43 | INFO | app.api.auth | user=- | Login attempt: name=admin
+2026-03-12 17:48:43 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-12 17:48:50 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 17:48:52 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=e77ff2b2-5b40-43f0-bde0-c64e665d9906
+2026-03-12 17:48:52 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=2f316aa7-7f4f-44a6-bed5-990e4c7ad385
+2026-03-12 17:48:56 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-12 17:50:22 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:56:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:57:55 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-12 17:58:17 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:58:21 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:42:01 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-12 18:42:02 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-12 18:42:24 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:32b-q8_0
+2026-03-12 18:43:48 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:43:58 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:54:30 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=2f316aa7-7f4f-44a6-bed5-990e4c7ad385
+2026-03-12 18:54:30 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-12 18:54:30 | INFO | app.main | user=- | Closing MCP connections
+2026-03-12 18:54:30 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-19 17:28:14 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-19 17:28:14 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-19 17:28:14 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-19 17:28:14 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:28:16 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-19 17:28:16 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:28:19 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-19 17:28:19 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:28:24 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-19 17:28:24 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-19 17:28:24 | INFO | app.main | user=- | Available tools loaded:
+2026-03-19 17:31:46 | INFO | app.main | user=- | Closing MCP connections
+2026-03-19 17:31:46 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-19 17:31:51 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-19 17:31:51 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3.5:9b clickhouse=10.0.3.4:8124/xingzuo
+2026-03-19 17:31:51 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-19 17:31:51 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:31:53 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-19 17:31:53 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:31:55 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-19 17:31:55 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:31:58 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-19 17:31:58 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-19 17:31:58 | INFO | app.main | user=- | Available tools loaded:
+2026-03-19 17:32:29 | INFO | app.api.auth | user=- | Login attempt: name=admin
+2026-03-19 17:32:30 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-19 17:32:34 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3.5:9b
+2026-03-19 17:32:53 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3.5:9b
+2026-03-19 17:32:55 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-19 17:32:58 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=57f6a65e-d985-4b9b-b862-edc7b621fadc
+2026-03-19 17:32:58 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-19 17:33:05 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 404 Not Found"
+2026-03-19 17:33:05 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError: model "qwen3.5:9b" not found, try pulling it first (status code: 404)
+2026-03-19 17:34:04 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=57f6a65e-d985-4b9b-b862-edc7b621fadc
+2026-03-19 17:34:04 | INFO | app.main | user=- | Closing MCP connections
+2026-03-19 17:34:05 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-19 17:34:09 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-19 17:34:09 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3.5:9b clickhouse=10.0.3.4:8124/xingzuo
+2026-03-19 17:34:09 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-19 17:34:09 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:34:10 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-19 17:34:10 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:34:12 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-19 17:34:12 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:34:15 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-19 17:34:15 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-19 17:34:15 | INFO | app.main | user=- | Available tools loaded:
+2026-03-19 17:34:21 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=57f6a65e-d985-4b9b-b862-edc7b621fadc
+2026-03-19 17:34:27 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=57f6a65e-d985-4b9b-b862-edc7b621fadc
+2026-03-19 17:34:28 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=8fd5b637-38ee-48b2-b28d-8d8d7ca02180
+2026-03-19 17:34:44 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:35:04 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:35:51 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:36:38 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=9d1a6c14-c0bb-4f0b-944f-c2b604b3890e
+2026-03-19 17:36:38 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8fd5b637-38ee-48b2-b28d-8d8d7ca02180
+2026-03-19 17:37:20 | INFO | app.agent.nodes.planner | user=a138a746935c4b6da846c0ac165ec297 | Planner running
+2026-03-19 17:37:21 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor running
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task start: 计算 3**1 的值
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor call tool: power
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task end: status=success duration_ms=8
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor running
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task start: 计算 3 * 7 的值
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor call tool: multiply
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task end: status=success duration_ms=4
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor running
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task start: 计算 3.117 ** 0.369871 的值
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor call tool: power
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task end: status=success duration_ms=5
+2026-03-19 17:37:30 | INFO | app.agent.nodes.summarizer | user=a138a746935c4b6da846c0ac165ec297 | Summarizer running
+2026-03-19 17:37:30 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:37:54 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=9d1a6c14-c0bb-4f0b-944f-c2b604b3890e
+2026-03-19 17:39:14 | INFO | app.main | user=- | Closing MCP connections
+2026-03-19 17:39:14 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-19 17:39:19 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-19 17:39:19 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-19 17:39:19 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-19 17:39:19 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:39:21 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-19 17:39:21 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:39:23 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-19 17:39:23 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:39:25 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-19 17:39:25 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-19 17:39:25 | INFO | app.main | user=- | Available tools loaded:
+2026-03-19 17:39:42 | INFO | app.api.auth | user=- | Login attempt: name=admin
+2026-03-19 17:39:43 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-19 17:39:48 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-19 17:41:03 | INFO | app.api.auth | user=- | Login attempt: name=admin
+2026-03-19 17:41:03 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-19 17:41:09 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=8fd5b637-38ee-48b2-b28d-8d8d7ca02180
+2026-03-19 17:41:15 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8fd5b637-38ee-48b2-b28d-8d8d7ca02180
+2026-03-19 17:41:16 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=9d1a6c14-c0bb-4f0b-944f-c2b604b3890e
+2026-03-19 17:41:20 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=9d1a6c14-c0bb-4f0b-944f-c2b604b3890e
+2026-03-19 17:41:21 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=7e37f127-b1e6-4de7-830c-81f0567e7ac0
+2026-03-19 17:41:29 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 752, in inner
+    async with self._client.stream(*args, **kwargs) as r:
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2026-03-19 17:42:28 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=7e37f127-b1e6-4de7-830c-81f0567e7ac0
+2026-03-19 17:42:28 | INFO | app.main | user=- | Closing MCP connections
+2026-03-19 17:42:29 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-19 17:42:33 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-19 17:42:33 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-19 17:42:33 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-19 17:42:33 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:42:35 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-19 17:42:35 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:42:37 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-19 17:42:37 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:42:39 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-19 17:42:39 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-19 17:42:39 | INFO | app.main | user=- | Available tools loaded:
+2026-03-19 17:43:10 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=7e37f127-b1e6-4de7-830c-81f0567e7ac0
+2026-03-19 17:43:14 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=7e37f127-b1e6-4de7-830c-81f0567e7ac0
+2026-03-19 17:43:15 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=029aec51-8b6a-4eff-bcc1-726857313aea
+2026-03-19 17:43:38 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 752, in inner
+    async with self._client.stream(*args, **kwargs) as r:
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2026-03-19 17:43:55 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=029aec51-8b6a-4eff-bcc1-726857313aea
+2026-03-19 17:43:58 | INFO | app.api.auth | user=- | Login attempt: name=zzy222
+2026-03-19 17:43:58 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-19 17:44:01 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:44:02 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=7c7f44bd-2b26-4ee1-84ca-13e9cefd5b39
+2026-03-19 17:44:02 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:44:03 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=299fb0a1-5126-4eee-b30b-e40a50b65005
+2026-03-19 17:44:03 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=7c7f44bd-2b26-4ee1-84ca-13e9cefd5b39
+2026-03-19 17:44:04 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:44:04 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=299fb0a1-5126-4eee-b30b-e40a50b65005
+2026-03-19 17:44:05 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=8121f180-15ab-46d9-9afd-afed503e3cd8
+2026-03-19 17:44:05 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:44:11 | ERROR | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 752, in inner
+    async with self._client.stream(*args, **kwargs) as r:
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2026-03-19 17:46:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=8121f180-15ab-46d9-9afd-afed503e3cd8
+2026-03-19 17:47:14 | INFO | app.main | user=- | Closing MCP connections
+2026-03-19 17:47:15 | INFO | app.main | user=- | ScAI Agent Backend shutdown complete
+2026-03-19 17:47:19 | INFO | app.logging_config | user=- | Logging configured at D:\xingzuo\ScAI_K8S\SCAI_agent\backend\logs
+2026-03-19 17:47:19 | INFO | app.config | user=- | Settings loaded: env_file=D:\xingzuo\ScAI_K8S\SCAI_agent\backend\.env backend=0.0.0.0:8000 default_llm=ollama/qwen3:30b-a3b-thinking-2507-q8_0 clickhouse=10.0.3.4:8124/xingzuo
+2026-03-19 17:47:19 | INFO | app.main | user=- | ScAI Agent Backend starting
+2026-03-19 17:47:19 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [calculator]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:47:21 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [calculator], tools=5
+2026-03-19 17:47:21 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [chart]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:47:23 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [chart], tools=1
+2026-03-19 17:47:23 | INFO | app.mcp_manager.manager | user=- | Resolved MCP command for [satellites_query]: python -> D:\Conda\anaconda\envs\ScAI\python.exe
+2026-03-19 17:47:25 | INFO | app.mcp_manager.manager | user=- | Connected MCP service [satellites_query], tools=1
+2026-03-19 17:47:25 | INFO | app.main | user=- | MCP Manager initialized: tools=7
+2026-03-19 17:47:25 | INFO | app.main | user=- | Available tools loaded:
+2026-03-19 17:47:36 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:47:38 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 17:47:38 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:48:35 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:49:17 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:49:56 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=70fd823a-363c-4843-b842-e645e0f4010b
+2026-03-19 17:49:56 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 17:50:35 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 17:50:41 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 计算3.13的8.179次方
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: power
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=7
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 计算2.17乘以3.175
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: multiply
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=5
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 计算9.117的2.113次方
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: power
+2026-03-19 17:51:51 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=4
+2026-03-19 17:51:51 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 17:51:53 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:52:55 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:52:55 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=70fd823a-363c-4843-b842-e645e0f4010b
+2026-03-19 17:52:59 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=7c7f44bd-2b26-4ee1-84ca-13e9cefd5b39
+2026-03-19 17:52:59 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:53:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=7c7f44bd-2b26-4ee1-84ca-13e9cefd5b39
+2026-03-19 17:53:06 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=299fb0a1-5126-4eee-b30b-e40a50b65005
+2026-03-19 17:53:16 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=70fd823a-363c-4843-b842-e645e0f4010b
+2026-03-19 17:53:16 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=299fb0a1-5126-4eee-b30b-e40a50b65005
+2026-03-19 17:53:17 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 17:53:17 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=70fd823a-363c-4843-b842-e645e0f4010b
+2026-03-19 17:53:21 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 17:53:26 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:54:42 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:54:42 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 查询2024年中美俄三国卫星发射数量
+2026-03-19 17:54:42 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: query_satellites
+2026-03-19 17:54:47 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL generated SQL: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+WHERE
+  country IN ('CN', 'US', 'RU')
+  AND toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))) BETWEEN '2024-01-01' AND '2024-12-31'
+GROUP BY country
+ORDER BY country
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | NL2SQL SQL to execute: SELECT
+  country,
+  COUNT(*) AS count
+FROM satellites
+WHERE
+  country IN ('CN', 'US', 'RU')
+  AND toDate(coalesce(parseDateTimeBestEffortOrNull(launchDate), parseDateTimeOrNull(launchDate, '%Y %b %d'))) BETWEEN '2024-01-01' AND '2024-12-31'
+GROUP BY country
+ORDER BY country
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=85815
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 根据查询结果绘制柱状图
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: draw_chart
+2026-03-19 17:56:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=181
+2026-03-19 17:56:08 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 17:56:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:57:02 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 17:57:02 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 17:57:04 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:57:04 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 17:57:09 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 17:57:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4bfbff5c-b10d-4de8-a60a-220143f2b455
+2026-03-19 17:57:10 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4ac7072a-6853-4b0f-8331-8efd966b065e
+2026-03-19 17:57:10 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 17:57:13 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 17:57:18 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 使用draw_chart工具绘制小麦年产量折线图
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor call tool: draw_chart
+2026-03-19 17:59:08 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=134
+2026-03-19 17:59:08 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 18:00:57 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4ac7072a-6853-4b0f-8331-8efd966b065e
+2026-03-19 18:00:59 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:01:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:01:12 | INFO | app.api.auth | user=- | Login attempt: name=zzy222
+2026-03-19 18:01:12 | INFO | app.api.auth | user=4a8166e72ad94f83bb107af41671e674 | Login success: name=zzy222
+2026-03-19 18:01:13 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:05:45 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:05:45 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:06 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:09 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=4ac7072a-6853-4b0f-8331-8efd966b065e
+2026-03-19 18:10:15 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:15 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=4ac7072a-6853-4b0f-8331-8efd966b065e
+2026-03-19 18:10:22 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=91cb23a6-5b84-440c-a4cc-566cd71339fb
+2026-03-19 18:10:22 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=13fdd1c6-bd98-4f33-b44a-3f156392c1d1
+2026-03-19 18:10:28 | INFO | app.agent.nodes.planner | user=4a8166e72ad94f83bb107af41671e674 | Planner running
+2026-03-19 18:10:29 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 18:10:52 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor running
+2026-03-19 18:10:52 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task start: 回复用户问候
+2026-03-19 18:10:54 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 18:11:09 | INFO | app.agent.nodes.executor | user=4a8166e72ad94f83bb107af41671e674 | Executor task end: status=success duration_ms=16312
+2026-03-19 18:11:09 | INFO | app.agent.nodes.summarizer | user=4a8166e72ad94f83bb107af41671e674 | Summarizer running
+2026-03-19 18:11:10 | INFO | httpx | user=4a8166e72ad94f83bb107af41671e674 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 18:19:40 | INFO | app.api.chat | user=- | WebSocket connect attempt: session_id=971f59f9-1935-4338-bff8-45125e645f10
+2026-03-19 18:19:40 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=91cb23a6-5b84-440c-a4cc-566cd71339fb
+2026-03-19 18:19:50 | INFO | app.api.chat | user=4a8166e72ad94f83bb107af41671e674 | WebSocket disconnected: session_id=971f59f9-1935-4338-bff8-45125e645f10

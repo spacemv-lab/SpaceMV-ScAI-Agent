@@ -1,0 +1,360 @@
+2026-03-12 15:24:38 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:25:30 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 15:30:26 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 15:40:31 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:14 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:17 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:21 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:25 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:29 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:33 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:37 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:41 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:45 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:49 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:53 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:45:57 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:01 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:05 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:09 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:12 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:16 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:20 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:24 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:28 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:32 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:36 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:40 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:46:51 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 15:58:08 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket connect attempt: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 16:05:21 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 16:31:28 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-12 17:14:32 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-12 17:14:57 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:32b-q8_0
+2026-03-12 17:15:07 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM params updated: user_id=a138a746935c4b6da846c0ac165ec297 temperature=0.3 max_tokens=11200 top_p=0.9 top_k=40
+2026-03-12 17:17:19 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:43:04 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 17:43:44 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:43:44 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:44:34 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8feb1517-c6a7-4021-91fb-4b27ddb3ab1c
+2026-03-12 17:46:03 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 502 Bad Gateway"
+2026-03-12 17:46:03 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 340, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<6 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError:  (status code: 502)
+2026-03-12 17:46:12 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:46:25 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:47:31 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=87005d9a-1e89-4094-b564-1d9a03710216
+2026-03-12 17:48:43 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-12 17:50:22 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 17:57:55 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-12 17:58:17 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:42:01 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-12 18:42:24 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:32b-q8_0
+2026-03-12 18:43:58 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 200 OK"
+2026-03-12 18:54:30 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-19 17:32:30 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-19 17:32:34 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3.5:9b
+2026-03-19 17:32:53 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3.5:9b
+2026-03-19 17:32:58 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=49f006eb-b896-4636-9055-7132b4053060
+2026-03-19 17:33:05 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.10.124:31434/api/chat "HTTP/1.1 404 Not Found"
+2026-03-19 17:33:05 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 757, in inner
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError: model "qwen3.5:9b" not found, try pulling it first (status code: 404)
+2026-03-19 17:34:04 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=57f6a65e-d985-4b9b-b862-edc7b621fadc
+2026-03-19 17:34:27 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=57f6a65e-d985-4b9b-b862-edc7b621fadc
+2026-03-19 17:34:44 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:35:04 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:35:51 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:36:38 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8fd5b637-38ee-48b2-b28d-8d8d7ca02180
+2026-03-19 17:37:20 | INFO | app.agent.nodes.planner | user=a138a746935c4b6da846c0ac165ec297 | Planner running
+2026-03-19 17:37:21 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor running
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task start: 计算 3**1 的值
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor call tool: power
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task end: status=success duration_ms=8
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor running
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task start: 计算 3 * 7 的值
+2026-03-19 17:37:29 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor call tool: multiply
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task end: status=success duration_ms=4
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor running
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task start: 计算 3.117 ** 0.369871 的值
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor call tool: power
+2026-03-19 17:37:30 | INFO | app.agent.nodes.executor | user=a138a746935c4b6da846c0ac165ec297 | Executor task end: status=success duration_ms=5
+2026-03-19 17:37:30 | INFO | app.agent.nodes.summarizer | user=a138a746935c4b6da846c0ac165ec297 | Summarizer running
+2026-03-19 17:37:30 | INFO | httpx | user=a138a746935c4b6da846c0ac165ec297 | HTTP Request: POST http://10.0.3.4:11434/api/chat "HTTP/1.1 200 OK"
+2026-03-19 17:37:54 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=9d1a6c14-c0bb-4f0b-944f-c2b604b3890e
+2026-03-19 17:39:43 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-19 17:39:48 | INFO | app.api.llm | user=a138a746935c4b6da846c0ac165ec297 | User LLM config updated: user_id=a138a746935c4b6da846c0ac165ec297 provider=ollama model=qwen3:30b-a3b-thinking-2507-q8_0
+2026-03-19 17:41:03 | INFO | app.api.auth | user=a138a746935c4b6da846c0ac165ec297 | Login success: name=admin
+2026-03-19 17:41:15 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=8fd5b637-38ee-48b2-b28d-8d8d7ca02180
+2026-03-19 17:41:20 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=9d1a6c14-c0bb-4f0b-944f-c2b604b3890e
+2026-03-19 17:41:29 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 752, in inner
+    async with self._client.stream(*args, **kwargs) as r:
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2026-03-19 17:42:28 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=7e37f127-b1e6-4de7-830c-81f0567e7ac0
+2026-03-19 17:43:14 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=7e37f127-b1e6-4de7-830c-81f0567e7ac0
+2026-03-19 17:43:38 | ERROR | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | Direct LLM chat failed
+Traceback (most recent call last):
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xingzuo\ScAI_K8S\SCAI_agent\backend\app\api\chat.py", line 430, in run_direct_llm
+    async for chunk in llm.astream(messages):
+    ...<7 lines>...
+                await websocket.send_json({"type": "message_chunk", "content": filtered_delta})
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_core\language_models\chat_models.py", line 668, in astream
+    async for chunk in self._astream(
+    ...<25 lines>...
+        yielded = True
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1193, in _astream
+    async for chunk in self._aiterate_over_stream(messages, stop, **kwargs):
+    ...<5 lines>...
+        yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 1131, in _aiterate_over_stream
+    async for stream_resp in self._acreate_chat_stream(messages, stop, **kwargs):
+    ...<52 lines>...
+            yield chunk
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\langchain_ollama\chat_models.py", line 937, in _acreate_chat_stream
+    async for part in await self._async_client.chat(**chat_params):
+        yield part
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\ollama\_client.py", line 752, in inner
+    async with self._client.stream(*args, **kwargs) as r:
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Conda\anaconda\envs\ScAI\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2026-03-19 17:43:55 | INFO | app.api.chat | user=a138a746935c4b6da846c0ac165ec297 | WebSocket disconnected: session_id=029aec51-8b6a-4eff-bcc1-726857313aea
